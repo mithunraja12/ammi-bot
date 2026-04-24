@@ -1,0 +1,13 @@
+{
+  "name": "ammi-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot for Ammi's Kitchen",
+  "main": "bot.js",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.0",
+    "adm-zip": "^0.5.10",
+    "fluent-ffmpeg": "^2.1.2"
+  }
+}
